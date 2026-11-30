@@ -126,6 +126,19 @@
       <sub>Python · 2026</sub>
     </td>
   </tr>
+  <tr>
+    <td width="70">
+      <img src="https://img.shields.io/badge/09-00babc?style=flat-square&labelColor=161b22" alt="Project 9">
+    </td>
+    <td>
+      <a href="https://github.com/wolfredothewise/rag_against_the_machine"><strong>RAG Against the Machine</strong></a><br>
+      <sub>A hybrid retrieval-augmented generation engine with structure-aware chunking, custom BM25, dense retrieval and grounded local answers.</sub>
+    </td>
+    <td align="right" width="130">
+      <img src="https://img.shields.io/badge/Score-111%2F100-4caf00?style=flat-square&labelColor=555555" alt="Score 111/100"><br>
+      <sub>Python · RAG · LLM · 2026</sub>
+    </td>
+  </tr>
 </table>
 
 <br>
