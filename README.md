@@ -139,6 +139,19 @@
       <sub>Python · RAG · LLM · 2026</sub>
     </td>
   </tr>
+  <tr>
+    <td width="70">
+      <img src="https://img.shields.io/badge/10-00babc?style=flat-square&labelColor=161b22" alt="Project 10">
+    </td>
+    <td>
+      <a href="https://github.com/wolfredothewise/NetPractice"><strong>NetPractice</strong></a><br>
+      <sub>Networking fundamentals with IPv4 addressing, subnetting, routing tables and gateway configuration across 10 simulated levels.</sub>
+    </td>
+    <td align="right" width="130">
+      <img src="https://img.shields.io/badge/Score-100%2F100-4caf00?style=flat-square&labelColor=555555" alt="Score 100/100"><br>
+      <sub>Networking · 2026</sub>
+    </td>
+  </tr>
 </table>
 
 <br>
