@@ -100,6 +100,19 @@
       <sub>Python · LLM</sub>
     </td>
   </tr>
+  <tr>
+    <td width="70">
+      <img src="https://img.shields.io/badge/07-00babc?style=flat-square&labelColor=161b22" alt="Project 7">
+    </td>
+    <td>
+      <a href="https://github.com/wolfredothewise/codexion"><strong>Codexion</strong></a><br>
+      <sub>A concurrent C and pthreads scheduler inspired by the dining philosophers problem, with FIFO and EDF arbitration.</sub>
+    </td>
+    <td align="right" width="130">
+      <img src="https://img.shields.io/badge/Score-100%2F100-4caf00?style=flat-square&labelColor=555555" alt="Score 100/100"><br>
+      <sub>C · 2026</sub>
+    </td>
+  </tr>
 </table>
 
 <br>
